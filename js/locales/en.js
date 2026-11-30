@@ -39,7 +39,7 @@ window.PORTFOLIO_LOCALES.en = {
     "about03": "Selected experience",
     "about04": "The following cases connect product decisions to changes in policy, purchase experience and recommendations—and to business outcomes.",
     "careerSummary01": "Career foundation",
-    "careerSummary02": "How I would contribute",
+    "careerSummary02": "How I improve products",
     "dualExecution01": "Preserve the first experience; adjust supply and expiry",
     "dualExecution02": "Allocation baseline",
     "dualExecution03": "First accepted like",
@@ -109,7 +109,7 @@ window.PORTFOLIO_LOCALES.en = {
     "matchingResults09": "Why does acceptance fall as likes accumulate?",
     "matchingResults10": "From group averages to individual expected value",
     "matchingResults11": "Separate activity levels from accumulated likes, then test whether revised allocation improves outcomes.",
-    "navigation01": "Coupang Shopping · Lead PM application",
+    "navigation01": "Product Management Portfolio",
     "navigation04": "Closing",
     "navigation05": "Fullscreen is unavailable.",
     "navigation06": "Unable to load the image."
@@ -970,7 +970,7 @@ window.PORTFOLIO_LOCALES.en = {
           "qualification": "Activity and accumulated-like effects remain open research questions."
         }
       ],
-      "contribution": "In Coupang’s Shopping organization, I would use customer behavior data to improve discovery and purchasing, and measure the impact on business outcomes.",
+      "contribution": "I use customer behavior data to find friction in discovery and purchasing. After a change, I look at how the customer experience and business metrics move together.",
       "translationStatus": "ready"
     },
     {
@@ -1060,5 +1060,5 @@ window.PORTFOLIO_LOCALES.en = {
       "context": "Gold Spoon · Aug–Oct 2026 · CPO"
     }
   ],
-  "sourceRevision": "3d6fcb5faa1e56e2543f6c6eff83c1e1b7f2c8b16f4c66f32d0d8418afb47d0e"
+  "sourceRevision": "7095488b3f7a76d8b3d7bf5123f894b01e9efb352d2f0fdb5eea46abdc98cf1b"
 };

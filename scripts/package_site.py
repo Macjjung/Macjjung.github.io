@@ -43,7 +43,7 @@ for route in ['', *routes.values()]:
     source_root = root / prefix
     locales = check(source_root)
     files.update(str(prefix / name) for name in base_files)
-    favicon = 'assets/favicon.svg' if route else 'assets/coupang-favicon.png'
+    favicon = 'assets/coupang-favicon.png' if route == routes.get('coupang') else 'assets/favicon.svg'
     files.add(str(prefix / favicon))
     for data in locales:
         collect_verified_images(data['slides'], source_root, prefix)

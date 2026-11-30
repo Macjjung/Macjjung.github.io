@@ -39,7 +39,7 @@ window.PORTFOLIO_LOCALES.ko = {
     "about03": "영역별 주요 경험",
     "about04": "다음 세 사례에서는 제품 판단이 정책·경험·배정의 변화와 사업 지표로 이어지는 과정을 보여드립니다.",
     "careerSummary01": "경력의 기반",
-    "careerSummary02": "기여하고 싶은 일",
+    "careerSummary02": "제품을 개선하는 방식",
     "dualExecution01": "핵심 경험은 지키고, 지급량·사용 기한은 조정",
     "dualExecution02": "지급 기준",
     "dualExecution03": "첫 수락 경험에 필요한",
@@ -109,7 +109,7 @@ window.PORTFOLIO_LOCALES.ko = {
     "matchingResults09": "호감이 쌓이면 왜 수락률이 낮을까?",
     "matchingResults10": "등급 조합에서 개인별 기대값으로",
     "matchingResults11": "접속·활동 수준과 받은 호감 누적량을 분리해 분석하고, 후속 실험으로 배정 방향을 검증할 계획입니다.",
-    "navigation01": "쿠팡 Shopping · Lead PM 지원",
+    "navigation01": "Product Management Portfolio",
     "navigation04": "마무리",
     "navigation05": "전체 화면을 사용할 수 없습니다.",
     "navigation06": "이미지를 불러오지 못했습니다."
@@ -959,14 +959,14 @@ window.PORTFOLIO_LOCALES.ko = {
           "qualification": "활동성과 호감 누적의 영향은 검증 중인 질문"
         }
       ],
-      "contribution": "쿠팡 Shopping 조직에서도 고객의 탐색·구매 행동을 분석하고, 제품 변화와 사업 성과를 함께 검증하는 데 기여하고 싶습니다."
+      "contribution": "고객 행동 데이터로 탐색과 구매 과정의 문제를 찾고, 제품을 개선한 뒤 고객 경험과 사업 지표의 변화를 함께 확인합니다."
     },
     {
       "id": "thank-you",
       "title": "감사합니다.",
       "variant": "thank-you",
       "group": "마무리 · 감사합니다",
-      "invitation": "제품을 바꾼 판단과 실행 과정을 면접에서 더 자세히 말씀드리겠습니다."
+      "invitation": "사례에 담긴 제품 판단과 실행 과정에 대해 더 이야기 나눌 수 있기를 바랍니다."
     }
   ],
   "profile": {
