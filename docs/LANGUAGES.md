@@ -16,11 +16,11 @@
 `copy` 키는 `membersResults`, `purchaseResults` 등 렌더러 이름과 번호로 구분한다. 번역할 원문으로 검색하면 해당 키를 찾을 수 있다. 일부 문장은 강조·줄바꿈 주변의 여러 키로 구성되므로 전체 문장으로 읽고 번역한다. 값은 일반 텍스트이며 HTML 태그를 넣지 않는다. `\n`을 지원하는 본문 필드만 줄바꿈을 사용한다.
 
 ## 열기와 전환
-- 한국어: `index.html?lang=ko#cover`
-- 기본 / 영어: `index.html?lang=en#cover`
+- 기본 / 한국어: `index.html#cover` 또는 `index.html?lang=ko#cover`
+- 영어: `index.html?lang=en#cover`
 - 현재 장과 보기 모드를 유지한 채 상단 언어 선택 메뉴로 전환한다.
 - `view=reading`은 이어 읽기, `view=slides`는 한 장 보기다. 생략하면 화면 크기와 관계없이 Read all(이어 읽기)로 시작한다. 창 크기를 바꿔도 선택한 보기 모드를 유지한다.
-- lang 생략 또는 미지원 lang 값은 영어로 처리한다. 한국어는 lang=ko로 명시한다. 로컬 HTTP 서버와 파일 직접 열기 모두 사용할 수 있도록 일반 script 파일을 순서대로 읽는다.
+- 일반·Wanted 버전은 lang 생략 또는 미지원 값을 한국어로 처리한다. 쿠팡 지원본은 영어가 기본이다. 로컬 HTTP 서버와 파일 직접 열기 모두 사용할 수 있도록 일반 script 파일을 순서대로 읽는다.
 
 ## 영어 번역 순서
 1. `en.js`의 `slides`, `projects`, `profile`, `copy`를 번역한다. UI와 이미지 설명·캡션도 확인한다.
@@ -54,3 +54,6 @@
 - 영어에만 크기와 간격을 조정했다. 상세 수치는 DESIGN_SYSTEM.md, 수행 검수는 SLIDE-REVIEW.md를 따른다.
 
 2026-11-13 승인 반영: 구매 이벤트 8~11장의 새 4개 이벤트 분석과 자동 달성·고객 직접 수령 정책을 한·영에 반영했다. 표지는 액션 탭 중심으로 유지한다. 한국어 After는 purchase-event-after-direct-claim.png, 영어는 purchase-event-after-direct-claim-en.png를 사용하며 부분 AI 편집 안내를 유지한다. 영어 9장은 글자 크기를 줄이지 않고 가설 문장을 편집해 하단 주석 겹침을 해소했다.
+
+## 기본본 TRIA 반영 · 2026-12-04
+기본본은 한국어·영어 각 19장으로 TRIA 두 장을 추가했다. Wanted의 두 장 번역을 가져오고 회사 전용 표현 없이 기본본으로 연결했다. 실제 UI 이미지는 양 언어 모두 한국어 원본을 사용하며 캡션·메뉴는 번역한다.

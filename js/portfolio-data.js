@@ -2,7 +2,7 @@
 (() => {
   'use strict';
   const requested = new URLSearchParams(location.search).get('lang');
-  const locale = requested === 'ko' ? 'ko' : 'en';
+  const locale = requested === 'en' ? 'en' : 'ko';
   const data = window.PORTFOLIO_LOCALES[locale];
   if (!data) throw new Error('Missing portfolio locale: ' + locale);
   window.PORTFOLIO = data;

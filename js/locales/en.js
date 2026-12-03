@@ -18,7 +18,7 @@ window.PORTFOLIO_LOCALES.en = {
     "closeToc": "Close contents",
     "imageTitle": "View evidence",
     "closeImage": "Close image",
-    "description": "ChiHun Jung — Product Management Portfolio. Product strategy, monetization, purchase experience and recommendations.",
+    "description": "ChiHun Jung’s portfolio: product strategy, purchase experience, recommendation and the TRIA AI workspace.",
     "draftLabel": "English · In review",
     "titleSuffix": "PM Portfolio"
   },
@@ -37,7 +37,7 @@ window.PORTFOLIO_LOCALES.en = {
     "about01": "Career by company ",
     "about02": "Most recent first",
     "about03": "Selected experience",
-    "about04": "The following cases connect product decisions to changes in policy, purchase experience and recommendations—and to business outcomes.",
+    "about04": "The cases cover product strategy, purchase experience, recommendation and an AI workspace supporting PM analysis.",
     "careerSummary01": "Career foundation",
     "careerSummary02": "How I improve products",
     "dualExecution01": "Preserve the first experience; adjust supply and expiry",
@@ -180,11 +180,11 @@ window.PORTFOLIO_LOCALES.en = {
     },
     {
       "id": "contents",
-      "title": "Three decisions: customer value, purchase UX and recommendations",
+      "title": "From product decisions to AI-enabled PM work",
       "variant": "contents",
       "group": "INTRODUCTION",
       "stage": "",
-      "subtitle": "Three cases at TripleComma: business priorities → purchase and usage behavior → recommendation quality.",
+      "subtitle": "Four cases: product strategy, purchase experience, recommendation and AI-enabled work.",
       "translationStatus": "ready"
     },
     {
@@ -924,6 +924,116 @@ window.PORTFOLIO_LOCALES.en = {
       "translationStatus": "ready"
     },
     {
+      "id": "tria-workflow",
+      "variant": "tria-workflow",
+      "group": "04 · TRIA · AI WORKFLOW",
+      "stage": "PROBLEM & COLLABORATION",
+      "title": "An AI workspace for PMs to explore product data directly",
+      "subtitle": "TRIA connects distributed product context and data to support information retrieval, analysis and PRD drafting.",
+      "problemLabel": "THE PROBLEM",
+      "problemTitle": "Scattered information.\nRepeated analysis.",
+      "problems": [
+        [
+          "Access",
+          "Context spread across DBs, code and tools"
+        ],
+        [
+          "Queries",
+          "Raw-data retrieval drove token usage"
+        ],
+        [
+          "Meaning",
+          "Business rules missing from DB structure"
+        ]
+      ],
+      "roleLabel": "BUILT WITH ENGINEERING",
+      "roleTitle": "Data structure & business rules",
+      "roleBody": "Identify recurring analysis needs\nSupport data-mart refinement\nDefine domain rules and relationships",
+      "notes": [
+        "Supported PM adoption through internal technical sessions and sharing working practices."
+      ],
+      "translationStatus": "ready",
+      "screenLabel": "IN USE · Investigating an event-data discrepancy",
+      "screenHint": "Click the screen to enlarge",
+      "screens": [
+        {
+          "verified": true,
+          "src": "assets/images/triaimg_1.png",
+          "label": "01 · Question & investigation",
+          "alt": "TRIA investigating discrepancies between AppsFlyer and internal data using code and database queries",
+          "caption": "Question a discrepancy between AppsFlyer and internal data → investigate through code and DB queries"
+        },
+        {
+          "verified": true,
+          "src": "assets/images/triaimg_2.png",
+          "label": "02 · AI analysis response",
+          "alt": "TRIA response analyzing the difference between approval timing and app-event timing",
+          "caption": "AI response explaining the difference between approval timing and app-event timing"
+        }
+      ],
+      "connectionSummary": "Data marts, selected DBs, server code / Amplitude & AppsFlyer via MCP → TRIA · Claude (AWS Bedrock)"
+    },
+    {
+      "id": "tria-data-design",
+      "variant": "tria-data-design",
+      "group": "04 · TRIA · AI WORKFLOW",
+      "stage": "CONTRIBUTION & DESIGN DECISIONS",
+      "title": "Structure reusable data and define its business meaning",
+      "subtitle": "Organized recurring queries around shared data, and made service interpretation explicit through domain rules.",
+      "sections": [
+        {
+          "label": "01 · DATA-MART REFINEMENT",
+          "title": "Make recurring analysis reusable",
+          "problem": "Repeated queries against raw data led to excessive token usage.",
+          "steps": [
+            [
+              "Discover",
+              "Identify recurring data requests and analysis needs by team"
+            ],
+            [
+              "Structure",
+              "Support data-mart design around commonly used data"
+            ],
+            [
+              "Refine",
+              "Continuously incorporate newly recurring analysis needs"
+            ]
+          ],
+          "decisionLabel": "DESIGN DECISION",
+          "decision": "Structure reusable data before repeating retrieval requests"
+        },
+        {
+          "label": "02 · DOMAIN ONTOLOGY",
+          "title": "A like record does not establish a match",
+          "problem": "Defined business conditions alongside data relationships to guide AI interpretation.",
+          "steps": [
+            [
+              "Attributes",
+              "GoodFeeling: the like relationship and its status"
+            ],
+            [
+              "Relationships",
+              "Connect related data through the usernid foreign key"
+            ],
+            [
+              "Constraint",
+              "Check acceptance → classify as a match when accepted"
+            ]
+          ],
+          "decisionLabel": "DESIGN DECISION",
+          "decision": "Make meaning explicit through attributes, relationships and constraints"
+        }
+      ],
+      "outcomeLabel": "WORKING FOUNDATION",
+      "outcome": "Shared data and domain definitions\nfor retrieval, analysis and PRD support",
+      "learningLabel": "KEY LEARNING",
+      "learning": "Useful AI requires designing both\ndata structure and business meaning.",
+      "notes": [
+        "Built with engineering · My contribution: data-mart design support and refinement; domain attributes, relationships and constraints"
+      ],
+      "translationStatus": "ready"
+    },
+    {
       "id": "career-summary",
       "title": "Engineering foundations. Product judgment. Business ownership.",
       "variant": "career-summary",
@@ -970,7 +1080,7 @@ window.PORTFOLIO_LOCALES.en = {
           "qualification": "Activity and accumulated-like effects remain open research questions."
         }
       ],
-      "contribution": "I use customer behavior data to find friction in discovery and purchasing. After a change, I look at how the customer experience and business metrics move together.",
+      "contribution": "I improve products through customer behavior data, evaluate business outcomes and help teams explore and analyze data through AI-enabled workflows.",
       "translationStatus": "ready"
     },
     {
@@ -1058,7 +1168,19 @@ window.PORTFOLIO_LOCALES.en = {
         "matching-journey"
       ],
       "context": "Gold Spoon · Aug–Oct 2026 · CPO"
+    },
+    {
+      "id": "tria-workflow",
+      "number": "04",
+      "name": "TRIA · An AI workspace for PMs",
+      "skill": "AI workflow & data design",
+      "pages": "16–17",
+      "ids": [
+        "tria-workflow",
+        "tria-data-design"
+      ],
+      "context": "Internal PMs · Built with engineering · Data marts & domain ontology"
     }
   ],
-  "sourceRevision": "7095488b3f7a76d8b3d7bf5123f894b01e9efb352d2f0fdb5eea46abdc98cf1b"
+  "sourceRevision": "86230594fbebd7ad622414200617bf00560ad0658151317477af04207a0a36f8"
 };

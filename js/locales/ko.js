@@ -18,7 +18,7 @@ window.PORTFOLIO_LOCALES.ko = {
     "closeToc": "목차 닫기",
     "imageTitle": "자료 보기",
     "closeImage": "이미지 닫기",
-    "description": "제품 전략, 구매·보상 경험, 추천·배정 판단을 담은 ChiHun Jung의 Product Management Portfolio.",
+    "description": "제품 전략, 구매 경험, 추천 배정, TRIA AI 업무 환경 구축을 담은 ChiHun Jung의 Product Management Portfolio.",
     "draftLabel": "번역 준비 중 · 한국어 원문",
     "titleSuffix": "PM Portfolio"
   },
@@ -37,7 +37,7 @@ window.PORTFOLIO_LOCALES.ko = {
     "about01": "회사별 경력 흐름 ",
     "about02": "최신순",
     "about03": "영역별 주요 경험",
-    "about04": "다음 세 사례에서는 제품 판단이 정책·경험·배정의 변화와 사업 지표로 이어지는 과정을 보여드립니다.",
+    "about04": "제품 전략·구매 경험·추천 개선과 함께, PM의 분석 업무를 지원하는 AI 환경 구축 사례를 보여드립니다.",
     "careerSummary01": "경력의 기반",
     "careerSummary02": "제품을 개선하는 방식",
     "dualExecution01": "핵심 경험은 지키고, 지급량·사용 기한은 조정",
@@ -178,11 +178,11 @@ window.PORTFOLIO_LOCALES.ko = {
     },
     {
       "id": "contents",
-      "title": "고객 가치 · 구매 경험 · 추천 배정, 세 가지 제품 의사결정",
+      "title": "제품 의사결정부터 AI 업무 환경까지",
       "variant": "contents",
       "group": "INTRODUCTION",
       "stage": "",
-      "subtitle": "모두 트리플콤마에서 수행한 사례입니다. 사업의 우선순위 → 구매·사용 경험 → 추천 품질로 이어집니다."
+      "subtitle": "제품 전략 · 구매 경험 · 추천 배정 · AI 업무 환경 — 네 가지 문제 해결 사례입니다."
     },
     {
       "id": "members-growth",
@@ -913,6 +913,114 @@ window.PORTFOLIO_LOCALES.ko = {
       ]
     },
     {
+      "id": "tria-workflow",
+      "variant": "tria-workflow",
+      "group": "04 · TRIA · AI 업무 환경",
+      "stage": "문제와 공동 구축",
+      "title": "PM이 제품 정보를 직접 탐색하고 분석하는 AI 업무 환경",
+      "subtitle": "TRIA · 분산된 제품·데이터 정보를 연결해 정보 조회, 데이터 분석, PRD 작성을 지원했습니다.",
+      "problemLabel": "해결하려는 문제",
+      "problemTitle": "정보는 흩어져 있고,\n분석은 반복되었습니다",
+      "problems": [
+        [
+          "정보 접근",
+          "DB·코드·분석 도구에 정보 분산"
+        ],
+        [
+          "반복 조회",
+          "원천 데이터 조회로 토큰 사용 증가"
+        ],
+        [
+          "의미 해석",
+          "DB만으로 파악하기 어려운 업무 규칙"
+        ]
+      ],
+      "roleLabel": "개발팀과 공동 구축",
+      "roleTitle": "데이터 구조와 업무 규칙 설계",
+      "roleBody": "반복 분석 항목 조사\n데이터마트 설계 지원·고도화\n도메인 속성·관계·제약조건 정의",
+      "notes": [
+        "사내 기술 세션과 업무 방식 공유를 통해 PM의 AI·데이터 활용을 지원했습니다."
+      ],
+      "screenLabel": "실제 활용 · 이벤트 데이터 차이 조사",
+      "screenHint": "화면 클릭 시 확대",
+      "screens": [
+        {
+          "verified": true,
+          "src": "assets/images/triaimg_1.png",
+          "label": "01 · 질문과 데이터 조회",
+          "alt": "TRIA에서 AppsFlyer와 내부 데이터의 차이를 질문하고 코드·DB 조회를 진행하는 화면",
+          "caption": "AppsFlyer와 내부 데이터의 차이를 질문 → 코드·DB를 조회하며 원인 탐색"
+        },
+        {
+          "verified": true,
+          "src": "assets/images/triaimg_2.png",
+          "label": "02 · AI 분석 응답",
+          "alt": "TRIA가 승인 시점과 앱 이벤트 발생 시점의 차이를 분석한 응답 화면",
+          "caption": "승인 시점과 앱 이벤트 발생 시점의 차이를 설명하는 AI 응답"
+        }
+      ],
+      "connectionSummary": "데이터마트·일부 운영 DB·서버 코드 / Amplitude·AppsFlyer(MCP) → TRIA · Claude(AWS Bedrock)"
+    },
+    {
+      "id": "tria-data-design",
+      "variant": "tria-data-design",
+      "group": "04 · TRIA · AI 업무 환경",
+      "stage": "핵심 기여와 설계 판단",
+      "title": "AI가 활용할 데이터 구조와 서비스 해석 기준을 설계",
+      "subtitle": "반복 조회는 공통 데이터로 정리하고, 비즈니스 의미는 도메인 규칙으로 정의했습니다.",
+      "sections": [
+        {
+          "label": "01 · 데이터마트 고도화",
+          "title": "반복 분석에 필요한 데이터를 재사용하도록",
+          "problem": "원천 데이터 직접 조회가 반복되며 토큰 사용량이 커졌습니다.",
+          "steps": [
+            [
+              "조사",
+              "팀별 반복 조회 데이터·주요 분석 항목 파악"
+            ],
+            [
+              "구성",
+              "공통 데이터를 데이터마트로 구성하는 설계 지원"
+            ],
+            [
+              "고도화",
+              "새롭게 반복되는 분석 데이터를 지속 반영"
+            ]
+          ],
+          "decisionLabel": "설계 판단",
+          "decision": "조회 요청을 반복하기보다, 재사용할 데이터 구조를 먼저 정리"
+        },
+        {
+          "label": "02 · 도메인 온톨로지 설계",
+          "title": "호감 데이터의 존재와 매칭 성립을 구분",
+          "problem": "AI가 데이터 관계뿐 아니라 서비스의 판정 조건도 이해하도록 정의했습니다.",
+          "steps": [
+            [
+              "속성",
+              "GoodFeeling: 유저 간 호감 관계와 상태"
+            ],
+            [
+              "관계",
+              "usernid 외래키로 관련 데이터 연결"
+            ],
+            [
+              "제약조건",
+              "호감 수락 여부 확인 → 수락된 경우 매칭으로 판정"
+            ]
+          ],
+          "decisionLabel": "설계 판단",
+          "decision": "속성·관계·제약조건으로 데이터 해석 기준을 명시"
+        }
+      ],
+      "outcomeLabel": "구축한 업무 기반",
+      "outcome": "공통 데이터와 도메인 정의를 바탕으로\nPM의 정보 조회·분석·PRD 작성을 지원",
+      "learningLabel": "핵심 학습",
+      "learning": "AI 활용성을 높이려면\n데이터 구조와 업무의 의미를 함께 설계해야 합니다.",
+      "notes": [
+        "개발팀과 공동 구축 · 직접 기여: 데이터마트 설계 지원·고도화, 서비스 속성·관계·제약조건 정의"
+      ]
+    },
+    {
       "id": "career-summary",
       "title": "개발 경험 위에, 제품 판단과 사업 책임을 더했습니다",
       "variant": "career-summary",
@@ -959,7 +1067,7 @@ window.PORTFOLIO_LOCALES.ko = {
           "qualification": "활동성과 호감 누적의 영향은 검증 중인 질문"
         }
       ],
-      "contribution": "고객 행동 데이터로 탐색과 구매 과정의 문제를 찾고, 제품을 개선한 뒤 고객 경험과 사업 지표의 변화를 함께 확인합니다."
+      "contribution": "고객 행동 데이터로 제품을 개선하고 사업 지표를 검증하며, 팀이 데이터를 직접 탐색·분석하는 AI 업무 환경을 만듭니다."
     },
     {
       "id": "thank-you",
@@ -1045,6 +1153,18 @@ window.PORTFOLIO_LOCALES.ko = {
         "matching-journey"
       ],
       "context": "골드스푼 · 2026.08–10 · CPO"
+    },
+    {
+      "id": "tria-workflow",
+      "number": "04",
+      "name": "TRIA · PM을 위한 AI 업무 환경",
+      "skill": "AI 업무 환경·데이터 구조 설계",
+      "pages": "16–17",
+      "ids": [
+        "tria-workflow",
+        "tria-data-design"
+      ],
+      "context": "사내 PM 대상 · 개발팀 공동 구축 · 데이터마트·온톨로지 설계 기여"
     }
   ]
 };
