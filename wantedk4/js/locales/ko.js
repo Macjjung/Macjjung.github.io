@@ -18,7 +18,7 @@ window.PORTFOLIO_LOCALES.ko = {
     "closeToc": "목차 닫기",
     "imageTitle": "자료 보기",
     "closeImage": "이미지 닫기",
-    "description": "제품 전략, 구매·보상 경험, 추천·배정 판단을 담은 ChiHun Jung의 Product Management Portfolio.",
+    "description": "제품 전략, 추천 배정, TRIA AI 업무 환경 구축을 담은 ChiHun Jung의 Product Management Portfolio.",
     "draftLabel": "번역 준비 중 · 한국어 원문",
     "titleSuffix": "PM Portfolio"
   },
@@ -37,7 +37,7 @@ window.PORTFOLIO_LOCALES.ko = {
     "about01": "회사별 경력 흐름 ",
     "about02": "최신순",
     "about03": "영역별 주요 경험",
-    "about04": "다음 세 사례에서는 제품 판단이 정책·경험·배정의 변화와 사업 지표로 이어지는 과정을 보여드립니다.",
+    "about04": "제품 전략·추천 개선과 함께, PM의 분석 업무를 지원하는 AI 환경 구축 사례를 보여드립니다.",
     "careerSummary01": "경력의 기반",
     "careerSummary02": "기여하고 싶은 일",
     "dualExecution01": "핵심 경험은 지키고, 지급량·사용 기한은 조정",
@@ -74,18 +74,6 @@ window.PORTFOLIO_LOCALES.ko = {
     "membersResults12": "19,730원",
     "membersResults16": "더 블랙 · 상품 매출",
     "membersResults17": "월 800만~1,000만 원",
-    "purchaseProblem01": "개선 가설",
-    "purchaseProblem02": "정보를 행동으로 연결",
-    "purchaseProblem03": "고객이 판단할 정보와 실행할 행동을 함께 설계",
-    "purchaseProblem04": "고객의 질문",
-    "purchaseProblem05": "연결한 정보",
-    "purchaseProblem06": "기대 행동",
-    "purchaseProblem07": "설계 목표 · 혜택을 이해하고, 다음 구매를 판단하고, 직접 받은 보상을 사용할 기회로 연결",
-    "purchaseExecution01": "티켓 스토어 단계별 화면 확대",
-    "purchaseExecution02": "단계별 화면 ↗",
-    "purchaseExecution03": " 삽입 공간",
-    "purchaseExecution04": "기존 흐름",
-    "purchaseExecution05": "구매 시점과 보상을 사용할 수 있는 시점 사이에 대기",
     "matchingExecution08": "후속 R&D · 평가 기준",
     "matchingExecution09": "노출 한 장이 최종 행동으로 이어질 기대값",
     "matchingExecution10": " = 호감 전송 / 노출",
@@ -178,11 +166,11 @@ window.PORTFOLIO_LOCALES.ko = {
     },
     {
       "id": "contents",
-      "title": "고객 가치 · 구매 경험 · 추천 배정, 세 가지 제품 의사결정",
+      "title": "제품 의사결정부터 AI 업무 환경까지",
       "variant": "contents",
       "group": "INTRODUCTION",
       "stage": "",
-      "subtitle": "모두 트리플콤마에서 수행한 사례입니다. 사업의 우선순위 → 구매·사용 경험 → 추천 품질로 이어집니다."
+      "subtitle": "제품 전략 · 추천 배정 · AI 업무 환경 — 세 가지 문제 해결 사례입니다."
     },
     {
       "id": "members-growth",
@@ -384,252 +372,13 @@ window.PORTFOLIO_LOCALES.ko = {
       }
     },
     {
-      "id": "purchase",
-      "title": "더멤버스 구매 이벤트 개선",
-      "variant": "project",
-      "group": "02 · 더멤버스 구매 이벤트 개선",
-      "stage": "",
-      "subtitle": "",
-      "projectNumber": "02",
-      "skill": "행동 데이터 기반 구매·보상 경험 설계",
-      "summary": "달성 현황과 직접 보상 수령을 연결하고, 구매 구간별 보상을 조정한 이벤트 개선",
-      "meta": [
-        [
-          "담당 기간",
-          "2026.04–05 · 트리플콤마"
-        ],
-        [
-          "당시 역할",
-          "Lead Product Owner"
-        ],
-        [
-          "수행 범위",
-          "구매·소비 분석, 보상 정책·경험 설계"
-        ]
-      ],
-      "appendix": "purchase",
-      "concepts": [
-        "구매·소비 행동 분석",
-        "자동 달성·직접 수령",
-        "구매 구간별 보상 조정"
-      ],
-      "coverResult": "이벤트당 참여자 구매액 +33.9%",
-      "translationStatus": "ready"
-    },
-    {
-      "id": "purchase-problem",
-      "title": "구매와 소비의 연결을 보상 수령 경험으로 확장",
-      "variant": "purchase-problem",
-      "group": "02 · 더멤버스 구매 이벤트 개선",
-      "stage": "문제 정의 · 행동 설계",
-      "subtitle": "구매·소비의 시간적 연관성에서 출발해, 달성 현황·다음 목표·직접 보상 수령을 하나의 흐름으로 연결.",
-      "notes": [
-        "고객 질문과 기대 행동은 설계 의도를 설명한 것입니다. 구매·소비 상관관계는 가설의 근거로 사용했습니다."
-      ],
-      "reasoning": [
-        {
-          "label": "문제 정의",
-          "title": "구매와 보상 지급 사이의 대기",
-          "body": "기존 보상은 1주일 뒤 일괄 지급. 구매 시점과 보상을 사용할 수 있는 시점 사이에 대기 발생."
-        },
-        {
-          "label": "분석 근거",
-          "title": "구매와 소비가 가까운 시점에 연결",
-          "body": "성별·시차별 분석에서 주요 구매층인 남성의 구매와 소비가 가까운 시점에 강하게 연관됐습니다."
-        }
-      ],
-      "hypothesis": {
-        "title": "달성 직후 직접 수령으로 사용 기회를 연결",
-        "body": "조건 달성 직후 고객이 직접 보상을 받으면 실제 사용 기회를 늘리고 이벤트 이후 구매 감소도 완화할 수 있다는 가설."
-      },
-      "behaviorRows": [
-        {
-          "question": "지금 어디까지 달성했지?",
-          "information": "현재 달성 단계",
-          "action": "내 구매 상태 확인"
-        },
-        {
-          "question": "다음 혜택을 받으려면?",
-          "information": "다음 보상 + 필요한 구매량",
-          "action": "추가 구매 여부 판단"
-        },
-        {
-          "question": "지금 받을 수 있는 보상은?",
-          "information": "달성한 보상 + 받기 버튼",
-          "action": "직접 수령 → 사용 기회"
-        }
-      ],
-      "translationStatus": "ready"
-    },
-    {
-      "id": "purchase-policy",
-      "title": "자동 달성·직접 수령, 구매 구간에 따른 보상 재배분",
-      "variant": "purchase-execution",
-      "group": "02 · 더멤버스 구매 이벤트 개선",
-      "stage": "UX 실행 · AS-IS / TO-BE",
-      "subtitle": "① 구매 경험: 1주일 뒤 일괄 지급 → 조건 자동 달성 후 고객이 직접 보상 수령",
-      "panels": [
-        {
-          "image": {
-            "verified": true,
-            "src": "assets/images/purchase-event-before.png",
-            "alt": "Before 자료: 구매 조건 달성 후 1주일 뒤 일괄 지급하는 기존 이벤트 흐름",
-            "caption": ""
-          },
-          "label": "AS-IS",
-          "title": "1주일 뒤 일괄 지급",
-          "flow": "티켓 구매 → 조건 달성 → 1주일 뒤 보상 일괄 지급",
-          "placeholder": "변경 전 화면",
-          "description": "기존 이벤트 안내와 보상 지급 방식"
-        },
-        {
-          "image": {
-            "verified": true,
-            "src": "assets/images/purchase-event-after-direct-claim.png",
-            "alt": "After 자료: 구매 조건 자동 달성, 실시간 달성 현황과 고객 직접 보상 수령 흐름",
-            "caption": ""
-          },
-          "label": "TO-BE",
-          "title": "자동 달성 후 직접 수령",
-          "flow": "구매 → 조건 자동 달성 → 고객 직접 수령 → 사용 기회",
-          "placeholder": "변경 후 화면",
-          "description": "달성 현황 · 다음 보상 · 보상 받기 버튼",
-          "supplementalImage": {
-            "verified": true,
-            "src": "assets/images/purchase-event-stages.png",
-            "alt": "티켓 스토어 단계별 화면: 구매량·달성률·다음 보상·보상 받기 버튼",
-            "caption": "단계별 화면"
-          }
-        }
-      ],
-      "notes": [
-        "구매 경험과 지급 구조를 함께 조정. 이미지는 설명을 위해 일부 AI 편집되었습니다."
-      ],
-      "uxDecisions": [
-        [
-          "01",
-          "현재 상태",
-          "달성 단계를 확인"
-        ],
-        [
-          "02",
-          "다음 목표",
-          "보상과 필요 구매량 비교"
-        ],
-        [
-          "03",
-          "직접 수령",
-          "자동 달성 후 보상 받기"
-        ]
-      ],
-      "policyLabel": "② 보상 정책",
-      "policyText": "낮은 구매 구간의 보상은 축소 · 높은 구간 혜택은 기존 수준에 가깝게 유지",
-      "translationStatus": "ready"
-    },
-    {
-      "id": "purchase-results",
-      "title": "참여자 구매액 +33.9%, MAU 보정 후에도 +26.0%",
-      "variant": "purchase-results",
-      "group": "02 · 더멤버스 구매 이벤트 개선",
-      "stage": "성과 · 전후 각 4개 이벤트",
-      "subtitle": "활성 사용자 규모를 고려한 뒤에도 참여와 구매 지표가 높아졌고, 무료재화 지급량 대비 구매액도 개선.",
-      "notes": [
-        "노이즈 제거 후 전후 각 4개 이벤트 · 참여자의 이벤트 기간 3일 구매액. 전: 2025.06·07·08·09 / 후: 2026.05·06·08·09.",
-        "MAU 보정 = 이벤트별 성과 평균 ÷ 해당 4개월 평균 MAU. 참여자당 구매액·무료재화 지급 효율은 이벤트별 비율의 단순 평균."
-      ],
-      "mainLabel": "이벤트당 참여자 구매액 · 3일",
-      "mainBefore": "약 1,304만 원",
-      "mainAfter": "약 1,747만 원",
-      "before": "개편 전",
-      "after": "개편 후",
-      "growthContext": "해당 4개월 평균 MAU: 5,669.75 → 6,026명 (+6.3%)",
-      "secondary": [
-        [
-          "MAU당 이벤트 참여자 구매액",
-          "+26.0%",
-          "약 2,300 → 2,899원"
-        ],
-        [
-          "참여자 수 / MAU",
-          "+12.3%",
-          "5.04% → 5.65%"
-        ],
-        [
-          "무료재화 1단위당 구매액",
-          "+7.5%",
-          "2,447 → 2,631"
-        ]
-      ],
-      "strength": "참여 규모 +19.4% · 285.5 → 340.75명\n참여자당 평균 구매액 +12.1% · 45,711 → 51,230원",
-      "oldLabel": "후속 구매와 소비 · 별도 17일 분석",
-      "oldSummary": "종료 후 1~7일 매출 −1.7%p 악화 · 8~14일 +5.4%p 완화\n참여자의 소비 지수 개선 폭은 구매 지수보다 작음",
-      "oldDetailButton": "17일 분석의 범위·수치 보기 ↗",
-      "legacyTitle": "후속 구매와 소비 · 17일 분석",
-      "legacyIntro": "참여자는 전후 각 5개 이벤트, 서비스 전체는 전후 각 4개 이벤트. 아래 누적값은 이벤트 시작부터 종료 후 14일까지 총 17일 기준입니다. 일평균 기준은 이벤트 직전 14일입니다.",
-      "legacyRows": [
-        [
-          "참여자 수",
-          "282.2 → 333.6",
-          "+18.2%"
-        ],
-        [
-          "참여자 총 결제액 · 17일",
-          "약 2,602만 → 3,059만 원",
-          "+17.6%"
-        ],
-        [
-          "서비스 전체 결제액 · 17일",
-          "약 5,695만 → 6,500만 원",
-          "+14.1%"
-        ],
-        [
-          "서비스 전체 결제 지수",
-          "0.992 → 1.022",
-          "+0.030"
-        ],
-        [
-          "종료 후 1~7일 매출",
-          "−10.1% → −11.8%",
-          "−1.7 pp"
-        ],
-        [
-          "종료 후 8~14일 매출",
-          "−11.4% → −6.0%",
-          "+5.4 pp"
-        ],
-        [
-          "참여자 구매 지수",
-          "1.559 → 1.636",
-          "+0.077"
-        ],
-        [
-          "참여자 소비 지수",
-          "1.170 → 1.212",
-          "+0.042"
-        ]
-      ],
-      "legacyNext": "후속 계획: 보상 수령 직후 관심 콘텐츠·중단한 행동을 연결하는 넛지. 행동 완료율·3/7일 소비·후속 구매로 검증.",
-      "detailClose": "닫기",
-      "mainChange": "+33.9%",
-      "mainValues": [
-        13042525,
-        17467725
-      ],
-      "priorAnalysisNote": {
-        "formula": "지수 = 관찰 기간 누적값 ÷ (이벤트 전 일평균값 × 관찰일수)",
-        "description": "각 지표에 결제액·구매량·소비량을 대입하며, 관찰 기간은 이벤트 시작부터 종료 후 14일까지 총 17일입니다."
-      },
-      "comparisonNote": "MAU 보정은 사용자 규모를 고려한 전후 비교입니다. 고객 구성·가격·시기 등 다른 요인의 영향은 남아 있습니다.",
-      "translationStatus": "ready"
-    },
-    {
       "id": "matching",
       "title": "골드스푼, 소개 로직 개편",
       "variant": "project",
-      "group": "03 · 골드스푼 소개 로직 개편",
+      "group": "02 · 골드스푼 소개 로직 개편",
       "stage": "",
       "subtitle": "",
-      "projectNumber": "03",
+      "projectNumber": "02",
       "skill": "반응 데이터 기반 추천·배정 최적화",
       "summary": "소개카드의 반응 차이를 분석해 노출 배분을 조정하고, 호감 전송률을 11.2% 높였습니다.",
       "meta": [
@@ -652,7 +401,7 @@ window.PORTFOLIO_LOCALES.ko = {
       "id": "matching-decision",
       "title": "카드별 반응 차이를 충분히 반영하지 못한 기존 배정의 한계",
       "variant": "matching-problem",
-      "group": "03 · 골드스푼 소개 로직 개편",
+      "group": "02 · 골드스푼 소개 로직 개편",
       "stage": "문제 정의 · 개편 판단",
       "subtitle": "",
       "notes": [
@@ -722,7 +471,7 @@ window.PORTFOLIO_LOCALES.ko = {
       "id": "matching-execution",
       "title": "번호 오픈 효율과 공급 제약을 고려한 노출 상한 설계",
       "variant": "matching-execution",
-      "group": "03 · 골드스푼 소개 로직 개편",
+      "group": "02 · 골드스푼 소개 로직 개편",
       "stage": "1차 적용 · 노출 상한 설계",
       "subtitle": "제한된 카드 노출량으로 최종 번호 오픈 전환 효율을 높이는 배분 판단",
       "notes": [
@@ -829,7 +578,7 @@ window.PORTFOLIO_LOCALES.ko = {
       "id": "matching-journey",
       "title": "호감 전송률 +11.2%, 다음 과제는 수락으로 이어지는 배정",
       "variant": "matching-results",
-      "group": "03 · 골드스푼 소개 로직 개편",
+      "group": "02 · 골드스푼 소개 로직 개편",
       "stage": "1차 실측 결과 · 원인 검증",
       "subtitle": "관심과 재화 소비는 늘었지만 후속 전환율은 하락했습니다. 다음 개선은 사용자별 활동성과 받은 호감의 누적량을 구분하는 데서 시작합니다.",
       "chart": {
@@ -913,6 +662,114 @@ window.PORTFOLIO_LOCALES.ko = {
       ]
     },
     {
+      "id": "tria-workflow",
+      "variant": "tria-workflow",
+      "group": "03 · TRIA · AI 업무 환경",
+      "stage": "문제와 공동 구축",
+      "title": "PM이 제품 정보를 직접 탐색하고 분석하는 AI 업무 환경",
+      "subtitle": "TRIA · 분산된 제품·데이터 정보를 연결해 정보 조회, 데이터 분석, PRD 작성을 지원했습니다.",
+      "problemLabel": "해결하려는 문제",
+      "problemTitle": "정보는 흩어져 있고,\n분석은 반복되었습니다",
+      "problems": [
+        [
+          "정보 접근",
+          "DB·코드·분석 도구에 정보 분산"
+        ],
+        [
+          "반복 조회",
+          "원천 데이터 조회로 토큰 사용 증가"
+        ],
+        [
+          "의미 해석",
+          "DB만으로 파악하기 어려운 업무 규칙"
+        ]
+      ],
+      "roleLabel": "개발팀과 공동 구축",
+      "roleTitle": "데이터 구조와 업무 규칙 설계",
+      "roleBody": "반복 분석 항목 조사\n데이터마트 설계 지원·고도화\n도메인 속성·관계·제약조건 정의",
+      "notes": [
+        "사내 기술 세션과 업무 방식 공유를 통해 PM의 AI·데이터 활용을 지원했습니다."
+      ],
+      "screenLabel": "실제 활용 · 이벤트 데이터 차이 조사",
+      "screenHint": "화면 클릭 시 확대",
+      "screens": [
+        {
+          "verified": true,
+          "src": "assets/images/triaimg_1.png",
+          "label": "01 · 질문과 데이터 조회",
+          "alt": "TRIA에서 AppsFlyer와 내부 데이터의 차이를 질문하고 코드·DB 조회를 진행하는 화면",
+          "caption": "AppsFlyer와 내부 데이터의 차이를 질문 → 코드·DB를 조회하며 원인 탐색"
+        },
+        {
+          "verified": true,
+          "src": "assets/images/triaimg_2.png",
+          "label": "02 · AI 분석 응답",
+          "alt": "TRIA가 승인 시점과 앱 이벤트 발생 시점의 차이를 분석한 응답 화면",
+          "caption": "승인 시점과 앱 이벤트 발생 시점의 차이를 설명하는 AI 응답"
+        }
+      ],
+      "connectionSummary": "데이터마트·일부 운영 DB·서버 코드 / Amplitude·AppsFlyer(MCP) → TRIA · Claude(AWS Bedrock)"
+    },
+    {
+      "id": "tria-data-design",
+      "variant": "tria-data-design",
+      "group": "03 · TRIA · AI 업무 환경",
+      "stage": "핵심 기여와 설계 판단",
+      "title": "AI가 활용할 데이터 구조와 서비스 해석 기준을 설계",
+      "subtitle": "반복 조회는 공통 데이터로 정리하고, 비즈니스 의미는 도메인 규칙으로 정의했습니다.",
+      "sections": [
+        {
+          "label": "01 · 데이터마트 고도화",
+          "title": "반복 분석에 필요한 데이터를 재사용하도록",
+          "problem": "원천 데이터 직접 조회가 반복되며 토큰 사용량이 커졌습니다.",
+          "steps": [
+            [
+              "조사",
+              "팀별 반복 조회 데이터·주요 분석 항목 파악"
+            ],
+            [
+              "구성",
+              "공통 데이터를 데이터마트로 구성하는 설계 지원"
+            ],
+            [
+              "고도화",
+              "새롭게 반복되는 분석 데이터를 지속 반영"
+            ]
+          ],
+          "decisionLabel": "설계 판단",
+          "decision": "조회 요청을 반복하기보다, 재사용할 데이터 구조를 먼저 정리"
+        },
+        {
+          "label": "02 · 도메인 온톨로지 설계",
+          "title": "호감 데이터의 존재와 매칭 성립을 구분",
+          "problem": "AI가 데이터 관계뿐 아니라 서비스의 판정 조건도 이해하도록 정의했습니다.",
+          "steps": [
+            [
+              "속성",
+              "GoodFeeling: 유저 간 호감 관계와 상태"
+            ],
+            [
+              "관계",
+              "usernid 외래키로 관련 데이터 연결"
+            ],
+            [
+              "제약조건",
+              "호감 수락 여부 확인 → 수락된 경우 매칭으로 판정"
+            ]
+          ],
+          "decisionLabel": "설계 판단",
+          "decision": "속성·관계·제약조건으로 데이터 해석 기준을 명시"
+        }
+      ],
+      "outcomeLabel": "구축한 업무 기반",
+      "outcome": "공통 데이터와 도메인 정의를 바탕으로\nPM의 정보 조회·분석·PRD 작성을 지원",
+      "learningLabel": "핵심 학습",
+      "learning": "AI 활용성을 높이려면\n데이터 구조와 업무의 의미를 함께 설계해야 합니다.",
+      "notes": [
+        "개발팀과 공동 구축 · 직접 기여: 데이터마트 설계 지원·고도화, 서비스 속성·관계·제약조건 정의"
+      ]
+    },
+    {
       "id": "career-summary",
       "title": "개발 경험 위에, 제품 판단과 사업 책임을 더했습니다",
       "variant": "career-summary",
@@ -945,11 +802,11 @@ window.PORTFOLIO_LOCALES.ko = {
           "qualification": "정책·포지셔닝은 임원진과 논의 · 여러 활동이 반영된 사업 전체 성과"
         },
         {
-          "label": "고객 행동 → 구매 경험",
-          "title": "구매·달성·보상 수령을 하나의 흐름으로 연결",
-          "body": "더멤버스 이벤트의 달성 현황·다음 보상·직접 수령을 설계했습니다.",
-          "evidence": "결제 경험 기반 · PG 전환, 카드 OCR·저장 결제 설계 경험",
-          "qualification": "더블유클럽 결제 개선은 별도 회사·프로젝트 경험"
+          "label": "반복 업무 → AI 활용 환경",
+          "title": "데이터 구조와 서비스 해석 기준을 함께 설계",
+          "body": "개발팀과 TRIA를 공동 구축하며 데이터마트 고도화와 도메인 규칙 정의에 기여했습니다.",
+          "evidence": "PM의 정보 조회·데이터 분석·PRD 작성 지원",
+          "qualification": "팀별 반복 분석 항목 조사 · 속성·관계·제약조건 정의"
         },
         {
           "label": "관찰 결과 → 다음 판단",
@@ -959,7 +816,7 @@ window.PORTFOLIO_LOCALES.ko = {
           "qualification": "활동성과 호감 누적의 영향은 검증 중인 질문"
         }
       ],
-      "contribution": "Wanted에서도 고객 행동 데이터를 바탕으로 제품을 개선하고, 제품 변화와 사업 성과를 함께 검증하는 데 기여하고 싶습니다."
+      "contribution": "원티드랩에서도 고객 행동에 근거한 제품 개선과, 팀이 데이터를 직접 탐색·분석하는 AI 업무 환경 구축에 기여하고 싶습니다."
     },
     {
       "id": "thank-you",
@@ -1019,25 +876,11 @@ window.PORTFOLIO_LOCALES.ko = {
       "context": "더멤버스 · 2024.02–2026.07 · Lead Product Owner"
     },
     {
-      "id": "purchase",
-      "number": "02",
-      "name": "더멤버스 구매 이벤트 개선",
-      "skill": "행동 데이터 기반 구매·보상 경험 설계",
-      "pages": "08–11",
-      "ids": [
-        "purchase",
-        "purchase-problem",
-        "purchase-policy",
-        "purchase-results"
-      ],
-      "context": "더멤버스 · 2026.04–05 · Lead Product Owner"
-    },
-    {
       "id": "matching",
-      "number": "03",
+      "number": "02",
       "name": "골드스푼, 소개 로직 개편",
       "skill": "반응 데이터 기반 추천·배정 최적화",
-      "pages": "12–15",
+      "pages": "08–11",
       "ids": [
         "matching",
         "matching-decision",
@@ -1045,6 +888,18 @@ window.PORTFOLIO_LOCALES.ko = {
         "matching-journey"
       ],
       "context": "골드스푼 · 2026.08–10 · CPO"
+    },
+    {
+      "id": "tria-workflow",
+      "number": "03",
+      "name": "TRIA · PM을 위한 AI 업무 환경",
+      "skill": "AI 업무 환경·데이터 구조 설계",
+      "pages": "12–13",
+      "ids": [
+        "tria-workflow",
+        "tria-data-design"
+      ],
+      "context": "사내 PM 대상 · 개발팀 공동 구축 · 데이터마트·온톨로지 설계 기여"
     }
   ]
 };

@@ -328,7 +328,12 @@ button:focus-visible,a:focus-visible {
   display:none;
 }
 /* Intro and chapter covers deliberately have different silhouettes. */
+/* Wanted cover palette: https://www.wanted.co.kr/brandcenter/ */
 .variant-cover .slide-canvas {
+  --primary:#0066FF;
+  --secondary:#0066FF;
+  --ink:#14191E;
+  color:var(--ink);
   background:#fff;
 }
 .variant-cover .slide-body {
@@ -369,7 +374,7 @@ button:focus-visible,a:focus-visible {
   border-top:1px solid var(--line);
   padding-top:28px;
   font-size:22px;
-  border-image:linear-gradient(90deg,var(--brand-brown) 0% 20%,var(--secondary) 20% 40%,var(--brand-yellow) 40% 60%,var(--brand-green) 60% 80%,var(--brand-blue) 80% 100%) 1;
+  border-image:linear-gradient(90deg,#0066FF 0%,#00ADFF 25%,#8364FF 50%,#FF8EFF 75%,#FF5C00 100%) 1;
 }
 .cover-bottom a {
   display:flex;
@@ -533,7 +538,7 @@ button:focus-visible,a:focus-visible {
 .contents-list p:not(.caption) {
   font-size:23px;
 }
-.contents-list p.project-context { font-size:22px; color:var(--muted); margin-top:10px; }
+.contents-list p.project-context { font-size:20px; color:var(--muted); margin-top:3px; }
 .contents-page {
   font-size:22px;
   color:var(--muted);
@@ -547,6 +552,54 @@ button:focus-visible,a:focus-visible {
   font-weight:400;
   color:var(--secondary);
 }
+/* Wanted: TRIA case, conceptual connections and domain design. */
+.variant-tria-workflow .slide-header,.variant-tria-data-design .slide-header { margin-bottom:26px; }
+.variant-tria-workflow .slide-heading,.variant-tria-data-design .slide-heading { margin-bottom:28px; }
+.tria-kicker { color:var(--secondary); font-size:20px; font-weight:650; margin-bottom:16px; }
+.tria-workflow { height:100%; display:grid; grid-template-columns:440px 1fr; gap:36px; }
+.tria-sidebar { display:flex; flex-direction:column; gap:22px; min-height:0; }
+.tria-problem { padding:24px 28px; background:#F0F4F8; border-radius:16px; }
+.tria-problem h2 { margin-bottom:16px; font-size:27px; }
+.tria-problem>div { display:grid; grid-template-columns:90px 1fr; gap:12px; align-items:baseline; }
+.tria-problem>div+div { margin-top:16px; }
+.tria-problem h3 { font-size:21px; margin-bottom:5px; }
+.tria-problem p:not(.tria-kicker) { color:var(--muted); font-size:21px; line-height:1.4; }
+.tria-gallery { min-height:0; display:flex; flex-direction:column; }
+.tria-gallery-heading { display:flex; align-items:baseline; justify-content:space-between; gap:20px; }
+.tria-gallery-heading span { font-size:18px; color:var(--muted); }
+.tria-screen-tabs { display:flex; gap:12px; margin-bottom:14px; }
+.tria-screen-tabs button { padding:9px 20px; border:1px solid var(--line); border-radius:8px; font-size:20px; color:var(--muted); background:white; }
+.tria-screen-tabs button[aria-pressed="true"] { color:var(--secondary); background:#EDF5FF; border-color:#9BC8FF; font-weight:650; }
+.tria-screen-tabs button:focus-visible { outline:3px solid var(--secondary); outline-offset:3px; }
+.tria-gallery .evidence { flex:1; max-height:none; min-height:0; gap:10px; }
+.tria-gallery .image-open { flex:1; overflow:hidden; background:#F4F6F9; border:1px solid var(--line); border-radius:10px; cursor:zoom-in; }
+.tria-gallery .evidence img { width:100%; height:100%; max-height:100%; object-fit:contain; display:block; }
+.tria-gallery .evidence figcaption { font-size:20px; line-height:1.4; }
+.tria-connection { font-size:18px; line-height:1.4; color:var(--muted); margin-top:12px; }
+.tria-role { background:#EDF5FF; border-left:4px solid var(--secondary); padding:22px 26px; }
+.tria-role>span { color:var(--secondary); font-size:20px; font-weight:650; }
+.tria-role h2 { font-size:24px; margin:12px 0; }
+.tria-role p { font-size:21px; line-height:1.5; color:var(--muted); }
+.tria-design { height:100%; display:flex; flex-direction:column; gap:26px; }
+.tria-design-columns { display:grid; grid-template-columns:1fr 1fr; gap:38px; flex:1; }
+.tria-design-columns>section { border:1px solid var(--line); border-radius:16px; padding:24px 34px; display:flex; flex-direction:column; }
+.tria-design-columns h2 { font-size:29px; }
+.tria-context { font-size:22px; color:var(--muted); margin:12px 0 18px; }
+.tria-steps { display:grid; gap:16px; }
+.tria-steps>div { display:grid; grid-template-columns:40px 110px 1fr; gap:12px; align-items:baseline; }
+.tria-step-number { color:var(--secondary); font-size:21px; }
+.tria-steps h3 { font-size:22px; }
+.tria-steps p { font-size:22px; line-height:1.5; }
+.tria-decision { margin-top:auto; padding-top:18px; }
+.tria-decision span { color:var(--secondary); font-size:19px; font-weight:650; }
+.tria-decision p { font-size:23px; font-weight:600; margin-top:7px; padding-top:12px; border-top:2px solid #BEDBFA; }
+.tria-takeaway { background:#EDF5FF; border-radius:14px; display:grid; grid-template-columns:1fr 1fr; gap:38px; padding:20px 34px; }
+.tria-takeaway span { color:var(--secondary); font-size:20px; font-weight:650; }
+.tria-takeaway p { font-size:24px; margin-top:7px; }
+html[data-locale="en"] .tria-steps>div { grid-template-columns:36px 150px 1fr; gap:10px; }
+html[data-locale="en"] .tria-steps p,html[data-locale="en"] .tria-context,html[data-locale="en"] .tria-role p { font-size:21px; }
+html[data-locale="en"] .tria-problem p:not(.tria-kicker) { font-size:21px; line-height:1.45; }
+
 /* Strategy: corresponding rows, visible connections, selected actions. */
 .variant-strategy-decisions .slide-canvas { font-size:16px; line-height:normal; }
 .variant-strategy-decisions .slide-header { margin-bottom:20px; }

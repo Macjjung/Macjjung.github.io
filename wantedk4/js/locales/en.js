@@ -18,7 +18,7 @@ window.PORTFOLIO_LOCALES.en = {
     "closeToc": "Close contents",
     "imageTitle": "View evidence",
     "closeImage": "Close image",
-    "description": "ChiHun Jung — Product Management Portfolio. Product strategy, monetization, purchase experience and recommendations.",
+    "description": "ChiHun Jung’s portfolio: product strategy, recommendation and the TRIA AI workspace.",
     "draftLabel": "English · In review",
     "titleSuffix": "PM Portfolio"
   },
@@ -37,7 +37,7 @@ window.PORTFOLIO_LOCALES.en = {
     "about01": "Career by company ",
     "about02": "Most recent first",
     "about03": "Selected experience",
-    "about04": "The following cases connect product decisions to changes in policy, purchase experience and recommendations—and to business outcomes.",
+    "about04": "The cases cover product strategy, recommendation and an AI workspace supporting PM analysis.",
     "careerSummary01": "Career foundation",
     "careerSummary02": "How I would contribute",
     "dualExecution01": "Preserve the first experience; adjust supply and expiry",
@@ -74,18 +74,6 @@ window.PORTFOLIO_LOCALES.en = {
     "membersResults12": "₩19,730",
     "membersResults16": "The Black · Customer spend",
     "membersResults17": "₩8–10M per month",
-    "purchaseProblem01": "Hypothesis",
-    "purchaseProblem02": "From information to action",
-    "purchaseProblem03": "Show what customers need to decide—and do next",
-    "purchaseProblem04": "Customer question",
-    "purchaseProblem05": "Information shown",
-    "purchaseProblem06": "Intended action",
-    "purchaseProblem07": "Design goal: understand the offer, decide on the next purchase, then claim rewards for use.",
-    "purchaseExecution01": "Enlarge ticket-store stages",
-    "purchaseExecution02": "View steps ↗",
-    "purchaseExecution03": " placeholder",
-    "purchaseExecution04": "Previous flow",
-    "purchaseExecution05": "Customers had to wait between purchasing tickets and being able to use their rewards.",
     "matchingExecution08": "Next-stage R&D · Evaluation framework",
     "matchingExecution09": "Expected outcomes per impression",
     "matchingExecution10": " = likes sent / impressions",
@@ -180,11 +168,11 @@ window.PORTFOLIO_LOCALES.en = {
     },
     {
       "id": "contents",
-      "title": "Three decisions: customer value, purchase UX and recommendations",
+      "title": "From product decisions to AI-enabled PM work",
       "variant": "contents",
       "group": "INTRODUCTION",
       "stage": "",
-      "subtitle": "Three cases at TripleComma: business priorities → purchase and usage behavior → recommendation quality.",
+      "subtitle": "Three cases: product strategy, recommendation and AI-enabled work.",
       "translationStatus": "draft"
     },
     {
@@ -391,252 +379,13 @@ window.PORTFOLIO_LOCALES.en = {
       }
     },
     {
-      "id": "purchase",
-      "title": "The Members · Purchase promotions",
-      "variant": "project",
-      "group": "02 · The Members · Purchase promotions",
-      "stage": "",
-      "subtitle": "",
-      "projectNumber": "02",
-      "skill": "Behavior-led purchase & reward UX",
-      "summary": "Connect progress tracking with self-service reward claims, while adjusting rewards across purchase tiers.",
-      "meta": [
-        [
-          "Period",
-          "Apr–May 2026 · TripleComma"
-        ],
-        [
-          "Role",
-          "Lead Product Owner"
-        ],
-        [
-          "Scope",
-          "Purchase and usage analysis; reward policy and UX design"
-        ]
-      ],
-      "appendix": "purchase",
-      "translationStatus": "draft",
-      "concepts": [
-        "Analyze purchase & usage",
-        "Auto-qualify; claim rewards",
-        "Rebalance rewards by tier"
-      ],
-      "coverResult": "Participant spend per event +33.9%"
-    },
-    {
-      "id": "purchase-problem",
-      "title": "Connect purchase–usage insights to reward claims",
-      "variant": "purchase-problem",
-      "group": "02 · The Members · Purchase promotions",
-      "stage": "Problem & behavior design",
-      "subtitle": "Use purchase–usage timing to connect progress, the next target and self-service reward claims in one flow.",
-      "notes": [
-        "Customer questions and expected actions illustrate design intent. Purchase–usage correlation informed the hypothesis."
-      ],
-      "reasoning": [
-        {
-          "label": "Problem",
-          "title": "A wait between purchase and reward grant",
-          "body": "Rewards were granted in a batch one week later, creating a wait between purchase and the opportunity to use them."
-        },
-        {
-          "label": "Evidence",
-          "title": "Purchases and usage clustered in time",
-          "body": "Analysis by gender and time lag showed a strong near-term association for men, the main purchasing segment."
-        }
-      ],
-      "hypothesis": {
-        "title": "Claim rewards upon qualification",
-        "body": "Immediate claims could create more usage opportunities and soften the post-promotion decline."
-      },
-      "behaviorRows": [
-        {
-          "question": "Where do I stand?",
-          "information": "Current achievement tier",
-          "action": "Check purchase progress"
-        },
-        {
-          "question": "What unlocks the next reward?",
-          "information": "Next reward + purchase required",
-          "action": "Decide whether to buy more"
-        },
-        {
-          "question": "What can I claim now?",
-          "information": "Earned reward + claim button",
-          "action": "Claim → Opportunity to use"
-        }
-      ],
-      "translationStatus": "draft"
-    },
-    {
-      "id": "purchase-policy",
-      "title": "Automatic qualification, direct claims; rewards by tier",
-      "variant": "purchase-execution",
-      "group": "02 · The Members · Purchase promotions",
-      "stage": "UX execution · Before / After",
-      "subtitle": "① Purchase experience: batch grants one week later → automatic qualification, then customer-initiated claims",
-      "panels": [
-        {
-          "image": {
-            "verified": true,
-            "src": "assets/images/purchase-event-before-en.png",
-            "alt": "Before: qualifying purchases followed by a batch reward grant one week later. Partly AI-edited source visual.",
-            "caption": "Rewards granted in a batch one week later"
-          },
-          "label": "BEFORE",
-          "title": "Batch grant one week later",
-          "flow": "Buy tickets → Qualify → Batch reward grant one week later",
-          "placeholder": "Before screen",
-          "description": "Previous promotion and reward-grant flow"
-        },
-        {
-          "image": {
-            "verified": true,
-            "src": "assets/images/purchase-event-after-direct-claim-en.png",
-            "alt": "After: automatic qualification, real-time progress and customer-initiated reward claims. Partly AI-edited explanatory visual.",
-            "caption": "Automatic qualification; customers claim rewards"
-          },
-          "label": "AFTER",
-          "title": "Auto-qualify; claim rewards",
-          "flow": "Purchase → Automatic qualification → Customer claims reward → Use",
-          "placeholder": "After screen",
-          "description": "Progress, next reward and claim button",
-          "supplementalImage": {
-            "verified": true,
-            "src": "assets/images/purchase-event-stages.png",
-            "alt": "Ticket-store stages: purchase volume, progress, next reward and claim button. Korean source visual.",
-            "caption": "Reward-claim stages · Korean source"
-          }
-        }
-      ],
-      "notes": [
-        "Redesign the purchase experience and reward allocation together. Visuals are partly AI-edited for explanation."
-      ],
-      "uxDecisions": [
-        [
-          "01",
-          "Current status",
-          "Check the achieved tier"
-        ],
-        [
-          "02",
-          "Next target",
-          "Compare reward vs. purchase required"
-        ],
-        [
-          "03",
-          "Direct claim",
-          "Claim earned rewards"
-        ]
-      ],
-      "translationStatus": "draft",
-      "policyLabel": "② Reward allocation",
-      "policyText": "Reduce rewards at lower purchase tiers; keep higher-tier benefits near prior levels"
-    },
-    {
-      "id": "purchase-results",
-      "title": "Participant spend +33.9%; per MAU +26.0%",
-      "variant": "purchase-results",
-      "group": "02 · The Members · Purchase promotions",
-      "stage": "Results · 4 promotions before and after",
-      "subtitle": "Participation and spend rose relative to active-user scale, alongside higher spend per free-credit unit.",
-      "notes": [
-        "4 promotions per period after noise removal; participant spend during each 3-day promotion. Before: Jun–Sep 2025. After: May, Jun, Aug, Sep 2026.",
-        "MAU normalization = mean promotion outcome ÷ mean MAU of the four months. Spend per participant and per free-credit unit are means of promotion-level ratios."
-      ],
-      "translationStatus": "draft",
-      "mainLabel": "Participant spend per promotion · 3 days",
-      "mainBefore": "~₩13.04M",
-      "mainAfter": "~₩17.47M",
-      "before": "Before",
-      "after": "After",
-      "growthContext": "MAU averaged over each four-month set: 5,669.75 → 6,026 (+6.3%)",
-      "secondary": [
-        [
-          "Promotion participant spend per MAU",
-          "+26.0%",
-          "~₩2,300 → ₩2,899"
-        ],
-        [
-          "Participants / MAU",
-          "+12.3%",
-          "5.04% → 5.65%"
-        ],
-        [
-          "Spend per free-credit unit",
-          "+7.5%",
-          "2,447 → 2,631"
-        ]
-      ],
-      "strength": "Participants +19.4% · 285.5 → 340.75\nAverage spend per participant +12.1% · ₩45,711 → ₩51,230",
-      "oldLabel": "Post-promotion spend and usage · Separate 17-day analysis",
-      "oldSummary": "Days 1–7: −1.7 pp worse · Days 8–14: +5.4 pp improvement\nParticipant usage-index gains lagged purchase-index gains",
-      "oldDetailButton": "View 17-day analysis scope and results ↗",
-      "legacyTitle": "Post-promotion spend and usage · 17-day analysis",
-      "legacyIntro": "Participants: 5 promotions per period. Service-wide: 4 per period. Cumulative values below cover 17 days from promotion start through 14 days after it ends. Daily baselines use the 14 days immediately before each promotion.",
-      "legacyRows": [
-        [
-          "Participants",
-          "282.2 → 333.6",
-          "+18.2%"
-        ],
-        [
-          "Total participant spend · 17 days",
-          "~₩26.02M → ₩30.59M",
-          "+17.6%"
-        ],
-        [
-          "Service-wide spend · 17 days",
-          "~₩56.95M → ₩65.00M",
-          "+14.1%"
-        ],
-        [
-          "Service-wide spend index",
-          "0.992 → 1.022",
-          "+0.030"
-        ],
-        [
-          "Spend, days 1–7 after end",
-          "−10.1% → −11.8%",
-          "−1.7 pp"
-        ],
-        [
-          "Spend, days 8–14 after end",
-          "−11.4% → −6.0%",
-          "+5.4 pp"
-        ],
-        [
-          "Participant purchase index",
-          "1.559 → 1.636",
-          "+0.077"
-        ],
-        [
-          "Participant usage index",
-          "1.170 → 1.212",
-          "+0.042"
-        ]
-      ],
-      "legacyNext": "Next: nudge reward claimants toward relevant content or unfinished actions; evaluate completion, 3/7-day usage and subsequent purchases.",
-      "detailClose": "Close",
-      "mainChange": "+33.9%",
-      "mainValues": [
-        13042525,
-        17467725
-      ],
-      "priorAnalysisNote": {
-        "formula": "Index = cumulative value in the observation window ÷ (pre-promotion daily average × days observed)",
-        "description": "Use customer spend, ticket units purchased, or ticket units used. The 17-day window runs from promotion start through 14 days after it ends."
-      },
-      "comparisonNote": "MAU normalization accounts for user scale; customer mix, pricing and timing may still affect the comparison."
-    },
-    {
       "id": "matching",
       "title": "Gold Spoon · Recommendations",
       "variant": "project",
-      "group": "03 · Gold Spoon · Recommendations",
+      "group": "02 · Gold Spoon · Recommendations",
       "stage": "",
       "subtitle": "",
-      "projectNumber": "03",
+      "projectNumber": "02",
       "skill": "Response-led recommendation & allocation",
       "summary": "I analyzed response differences across profile cards and adjusted exposure allocation, increasing likes per impression by 11.2%.",
       "meta": [
@@ -660,7 +409,7 @@ window.PORTFOLIO_LOCALES.en = {
       "id": "matching-decision",
       "title": "Limitations of allocation without sufficient response differentiation",
       "variant": "matching-problem",
-      "group": "03 · Gold Spoon · Recommendations",
+      "group": "02 · Gold Spoon · Recommendations",
       "stage": "Problem definition · Allocation decision",
       "subtitle": "",
       "notes": [
@@ -731,7 +480,7 @@ window.PORTFOLIO_LOCALES.en = {
       "id": "matching-execution",
       "title": "Exposure caps: balancing contact unlocks and supply",
       "variant": "matching-execution",
-      "group": "03 · Gold Spoon · Recommendations",
+      "group": "02 · Gold Spoon · Recommendations",
       "stage": "First release · Exposure cap design",
       "subtitle": "Allocate limited profile impressions to improve contact-unlock conversion efficiency",
       "notes": [
@@ -839,7 +588,7 @@ window.PORTFOLIO_LOCALES.en = {
       "id": "matching-journey",
       "title": "Likes per impression rose 11.2%, but downstream conversion fell",
       "variant": "matching-results",
-      "group": "03 · Gold Spoon · Recommendations",
+      "group": "02 · Gold Spoon · Recommendations",
       "stage": "First-release results & investigation",
       "subtitle": "Like sending and Spoon usage rose, but downstream conversion fell. The next step is to distinguish activity effects from accumulated likes.",
       "chart": {
@@ -924,6 +673,116 @@ window.PORTFOLIO_LOCALES.en = {
       "translationStatus": "draft"
     },
     {
+      "id": "tria-workflow",
+      "variant": "tria-workflow",
+      "group": "03 · TRIA · AI WORKFLOW",
+      "stage": "PROBLEM & COLLABORATION",
+      "title": "An AI workspace for PMs to explore product data directly",
+      "subtitle": "TRIA connects distributed product context and data to support information retrieval, analysis and PRD drafting.",
+      "problemLabel": "THE PROBLEM",
+      "problemTitle": "Scattered information.\nRepeated analysis.",
+      "problems": [
+        [
+          "Access",
+          "Context spread across DBs, code and tools"
+        ],
+        [
+          "Queries",
+          "Raw-data retrieval drove token usage"
+        ],
+        [
+          "Meaning",
+          "Business rules missing from DB structure"
+        ]
+      ],
+      "roleLabel": "BUILT WITH ENGINEERING",
+      "roleTitle": "Data structure & business rules",
+      "roleBody": "Identify recurring analysis needs\nSupport data-mart refinement\nDefine domain rules and relationships",
+      "notes": [
+        "Supported PM adoption through internal technical sessions and sharing working practices."
+      ],
+      "translationStatus": "ready",
+      "screenLabel": "IN USE · Investigating an event-data discrepancy",
+      "screenHint": "Click the screen to enlarge",
+      "screens": [
+        {
+          "verified": true,
+          "src": "assets/images/triaimg_1.png",
+          "label": "01 · Question & investigation",
+          "alt": "TRIA investigating discrepancies between AppsFlyer and internal data using code and database queries",
+          "caption": "Question a discrepancy between AppsFlyer and internal data → investigate through code and DB queries"
+        },
+        {
+          "verified": true,
+          "src": "assets/images/triaimg_2.png",
+          "label": "02 · AI analysis response",
+          "alt": "TRIA response analyzing the difference between approval timing and app-event timing",
+          "caption": "AI response explaining the difference between approval timing and app-event timing"
+        }
+      ],
+      "connectionSummary": "Data marts, selected DBs, server code / Amplitude & AppsFlyer via MCP → TRIA · Claude (AWS Bedrock)"
+    },
+    {
+      "id": "tria-data-design",
+      "variant": "tria-data-design",
+      "group": "03 · TRIA · AI WORKFLOW",
+      "stage": "CONTRIBUTION & DESIGN DECISIONS",
+      "title": "Structure reusable data and define its business meaning",
+      "subtitle": "Organized recurring queries around shared data, and made service interpretation explicit through domain rules.",
+      "sections": [
+        {
+          "label": "01 · DATA-MART REFINEMENT",
+          "title": "Make recurring analysis reusable",
+          "problem": "Repeated queries against raw data led to excessive token usage.",
+          "steps": [
+            [
+              "Discover",
+              "Identify recurring data requests and analysis needs by team"
+            ],
+            [
+              "Structure",
+              "Support data-mart design around commonly used data"
+            ],
+            [
+              "Refine",
+              "Continuously incorporate newly recurring analysis needs"
+            ]
+          ],
+          "decisionLabel": "DESIGN DECISION",
+          "decision": "Structure reusable data before repeating retrieval requests"
+        },
+        {
+          "label": "02 · DOMAIN ONTOLOGY",
+          "title": "A like record does not establish a match",
+          "problem": "Defined business conditions alongside data relationships to guide AI interpretation.",
+          "steps": [
+            [
+              "Attributes",
+              "GoodFeeling: the like relationship and its status"
+            ],
+            [
+              "Relationships",
+              "Connect related data through the usernid foreign key"
+            ],
+            [
+              "Constraint",
+              "Check acceptance → classify as a match when accepted"
+            ]
+          ],
+          "decisionLabel": "DESIGN DECISION",
+          "decision": "Make meaning explicit through attributes, relationships and constraints"
+        }
+      ],
+      "outcomeLabel": "WORKING FOUNDATION",
+      "outcome": "Shared data and domain definitions\nfor retrieval, analysis and PRD support",
+      "learningLabel": "KEY LEARNING",
+      "learning": "Useful AI requires designing both\ndata structure and business meaning.",
+      "notes": [
+        "Built with engineering · My contribution: data-mart design support and refinement; domain attributes, relationships and constraints"
+      ],
+      "translationStatus": "ready"
+    },
+    {
       "id": "career-summary",
       "title": "Engineering foundations. Product judgment. Business ownership.",
       "variant": "career-summary",
@@ -956,11 +815,11 @@ window.PORTFOLIO_LOCALES.en = {
           "qualification": "Policies and positioning discussed with executives; results reflect multiple business initiatives."
         },
         {
-          "label": "Customer behavior → Purchase UX",
-          "title": "Connect purchase, eligibility and reward claim",
-          "body": "Designed promotion progress, next-reward guidance and self-service claims at The Members.",
-          "evidence": "Payments foundation: gateway migration, card OCR and saved-card UX",
-          "qualification": "Payment improvements at W Club are a separate company and project."
+          "label": "Recurring work → AI workspace",
+          "title": "Design data structure and business meaning together",
+          "body": "Co-built TRIA with engineering, contributing to data-mart refinement and domain rule definitions.",
+          "evidence": "Support PM information retrieval, data analysis and PRD drafting",
+          "qualification": "Identify recurring analysis needs; define attributes, relationships and constraints"
         },
         {
           "label": "Observed results → Next decision",
@@ -970,7 +829,7 @@ window.PORTFOLIO_LOCALES.en = {
           "qualification": "Activity and accumulated-like effects remain open research questions."
         }
       ],
-      "contribution": "At Wanted, I would use customer behavior data to improve the product and evaluate changes alongside business outcomes.",
+      "contribution": "At Wanted Lab, I want to improve products through behavioral evidence and help teams explore and analyze data through AI-enabled workflows.",
       "translationStatus": "draft"
     },
     {
@@ -1032,25 +891,11 @@ window.PORTFOLIO_LOCALES.en = {
       "context": "The Members · Feb 2024–Jul 2026 · Lead Product Owner"
     },
     {
-      "id": "purchase",
-      "number": "02",
-      "name": "The Members · Purchase promotions",
-      "skill": "Behavior-led purchase & reward UX",
-      "pages": "08–11",
-      "ids": [
-        "purchase",
-        "purchase-problem",
-        "purchase-policy",
-        "purchase-results"
-      ],
-      "context": "The Members · Apr–May 2026 · Lead Product Owner"
-    },
-    {
       "id": "matching",
-      "number": "03",
+      "number": "02",
       "name": "Gold Spoon · Recommendations",
       "skill": "Response-led recommendation & allocation",
-      "pages": "12–15",
+      "pages": "08–11",
       "ids": [
         "matching",
         "matching-decision",
@@ -1058,7 +903,19 @@ window.PORTFOLIO_LOCALES.en = {
         "matching-journey"
       ],
       "context": "Gold Spoon · Aug–Oct 2026 · CPO"
+    },
+    {
+      "id": "tria-workflow",
+      "number": "03",
+      "name": "TRIA · An AI workspace for PMs",
+      "skill": "AI workflow & data design",
+      "pages": "12–13",
+      "ids": [
+        "tria-workflow",
+        "tria-data-design"
+      ],
+      "context": "Internal PMs · Built with engineering · Data marts & domain ontology"
     }
   ],
-  "sourceRevision": "0a83ed66637e943dbe6f30ddd13f0620effe002dcbc2d690547c7f07579f97ea"
+  "sourceRevision": "448db33ba4cae97dc721c613745bc61bd1a2d2de72bb21a51ecb95fad2bcf871"
 };
