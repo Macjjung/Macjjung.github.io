@@ -662,6 +662,36 @@ window.PORTFOLIO_LOCALES.ko = {
       ]
     },
     {
+      "id": "tria",
+      "variant": "project",
+      "title": "TRIA · PM을 위한 AI 업무 환경",
+      "group": "03 · TRIA · AI 업무 환경",
+      "stage": "",
+      "subtitle": "",
+      "projectNumber": "03",
+      "skill": "AI 업무 환경·데이터 구조 설계",
+      "summary": "PM이 제품 정보를 직접 탐색·분석할 수 있도록, 개발팀과 AI 업무 환경을 구축했습니다.",
+      "meta": [
+        [
+          "주요 사용자",
+          "사내 Product Manager"
+        ],
+        [
+          "협업 역할",
+          "개발팀과 공동 구축"
+        ],
+        [
+          "핵심 기여",
+          "데이터마트 고도화 · 도메인 규칙 정의"
+        ]
+      ],
+      "concepts": [
+        "반복 분석 데이터 정리",
+        "도메인 규칙 정의",
+        "PM 업무에 활용"
+      ]
+    },
+    {
       "id": "tria-workflow",
       "variant": "tria-workflow",
       "group": "03 · TRIA · AI 업무 환경",
@@ -890,12 +920,13 @@ window.PORTFOLIO_LOCALES.ko = {
       "context": "골드스푼 · 2026.08–10 · CPO"
     },
     {
-      "id": "tria-workflow",
+      "id": "tria",
       "number": "03",
       "name": "TRIA · PM을 위한 AI 업무 환경",
       "skill": "AI 업무 환경·데이터 구조 설계",
-      "pages": "12–13",
+      "pages": "12–14",
       "ids": [
+        "tria",
         "tria-workflow",
         "tria-data-design"
       ],

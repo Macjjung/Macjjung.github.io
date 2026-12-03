@@ -673,6 +673,37 @@ window.PORTFOLIO_LOCALES.en = {
       "translationStatus": "draft"
     },
     {
+      "id": "tria",
+      "variant": "project",
+      "title": "TRIA · An AI workspace for PMs",
+      "group": "03 · TRIA · AI WORKFLOW",
+      "stage": "",
+      "subtitle": "",
+      "projectNumber": "03",
+      "skill": "AI workflow & data design",
+      "summary": "Built an AI workspace with engineering so PMs can directly explore and analyze product information.",
+      "meta": [
+        [
+          "Users",
+          "Internal Product Managers"
+        ],
+        [
+          "Collaboration",
+          "Co-built with engineering"
+        ],
+        [
+          "Contribution",
+          "Data-mart refinement · Domain rule definitions"
+        ]
+      ],
+      "concepts": [
+        "Structure recurring analysis data",
+        "Define domain rules",
+        "Enable everyday PM work"
+      ],
+      "translationStatus": "ready"
+    },
+    {
       "id": "tria-workflow",
       "variant": "tria-workflow",
       "group": "03 · TRIA · AI WORKFLOW",
@@ -905,17 +936,18 @@ window.PORTFOLIO_LOCALES.en = {
       "context": "Gold Spoon · Aug–Oct 2026 · CPO"
     },
     {
-      "id": "tria-workflow",
+      "id": "tria",
       "number": "03",
       "name": "TRIA · An AI workspace for PMs",
       "skill": "AI workflow & data design",
-      "pages": "12–13",
+      "pages": "12–14",
       "ids": [
+        "tria",
         "tria-workflow",
         "tria-data-design"
       ],
       "context": "Internal PMs · Built with engineering · Data marts & domain ontology"
     }
   ],
-  "sourceRevision": "448db33ba4cae97dc721c613745bc61bd1a2d2de72bb21a51ecb95fad2bcf871"
+  "sourceRevision": "95cdf93d139b8bfdd8bb46241c38b71bb6d6aa1b13a5e09f13f09eda1c74f6c2"
 };
