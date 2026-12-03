@@ -1,6 +1,6 @@
 (() => {
   'use strict';
-  const {slides, profile, projects, copy, ui, locale, status, aliases = {}} = window.PORTFOLIO;
+  const {slides, profile, projects, copy, ui, locale, aliases = {}} = window.PORTFOLIO;
   const $ = selector => document.querySelector(selector);
   const esc = value => String(value ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
   const lines = value => esc(value).replace(/\n/g, '<br>');
@@ -54,7 +54,7 @@
   function slideHTML(s,i) {
     const special=['cover','project','thank-you'].includes(s.variant);
     if(!renderers[s.variant]) throw new Error('Unknown slide variant: '+s.variant);
-    return `<article class="slide variant-${s.variant}" lang="${s.translationStatus === 'pending' ? 'ko' : locale}" id="${s.id}" aria-label="${i+1} / ${slides.length}"><div class="slide-canvas"><header class="slide-header"><span>${esc(profile.name)} / Product Manager</span><span>${special?'PORTFOLIO 2026':esc(s.group)}${status==='draft'?` <span class="locale-draft-label" lang="${locale}"> / ${esc(ui.draftLabel)}</span>`:''}</span></header>${special?'':`<div class="slide-heading">${tag(s.stage || 'INTRODUCTION')}<h1>${lines(s.title)}</h1><p class="subtitle">${esc(s.subtitle)}</p></div>`}<div class="slide-body">${renderers[s.variant](s)}</div>${s.notes?`<aside class="slide-notes">${s.notes.map(n=>`<p>${esc(n)}</p>`).join('')}</aside>`:''}<footer class="slide-footer"><span>${s.variant==='project'?esc(copy.navigation01):esc(s.group)}</span><span>${String(i+1).padStart(2,'0')} / ${slides.length}</span></footer></div></article>`;
+    return `<article class="slide variant-${s.variant}" lang="${s.translationStatus === 'pending' ? 'ko' : locale}" id="${s.id}" aria-label="${i+1} / ${slides.length}"><div class="slide-canvas"><header class="slide-header"><span>${esc(profile.name)} / Product Manager</span><span>${special?'PORTFOLIO 2026':esc(s.group)}</span></header>${special?'':`<div class="slide-heading">${tag(s.stage || 'INTRODUCTION')}<h1>${lines(s.title)}</h1><p class="subtitle">${esc(s.subtitle)}</p></div>`}<div class="slide-body">${renderers[s.variant](s)}</div>${s.notes?`<aside class="slide-notes">${s.notes.map(n=>`<p>${esc(n)}</p>`).join('')}</aside>`:''}<footer class="slide-footer"><span>${s.variant==='project'?esc(copy.navigation01):esc(s.group)}</span><span>${String(i+1).padStart(2,'0')} / ${slides.length}</span></footer></div></article>`;
   }
   const initialMode=new URLSearchParams(location.search).get('view');
   let reading=initialMode!=='slides',current=0,printMode=null,pointer=null,lastWheel=0;
@@ -101,7 +101,6 @@
   const ariaLabels={'.presentation':'presentation','.topbar nav':'navigation','#language-select':'language','#fullscreen':'fullscreen','#previous':'previous','#side-previous':'previous','#next':'next','#side-next':'next','#toc-dialog [data-close]':'closeToc','#image-dialog [data-close]':'closeImage'};
   Object.entries(ariaLabels).forEach(([selector,key])=>$(selector).setAttribute('aria-label',ui[key]));
   $('meta[name="description"]').content=ui.description;
-  if(status==='draft') $('.edition').textContent=ui.draftLabel;
   $('#language-select').value=locale;
   $('#language-select').onchange=e=>{
     const target=new URL(location.href);
